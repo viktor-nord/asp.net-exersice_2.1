@@ -1,0 +1,13 @@
+﻿@model List<exercise_2_1.Models.DogViewModel>
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+<div>this is the hello words file</div>
+
+@foreach (var dog in Model)
+{
+    <div>Your dog's name is: @dog.Name</div>
+    <div>Your dog's age is: @dog.Age</div>
+}
